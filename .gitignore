@@ -1,0 +1,10 @@
+# 构建与发布产物（由 script/ 重建，不入库）
+dist/
+release/
+tmp/
+__pycache__/
+*.pyc
+
+# 备份文件
+*.before_*
+*.orig
